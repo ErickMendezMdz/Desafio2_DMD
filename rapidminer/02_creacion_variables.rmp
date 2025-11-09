@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?><process version="12.0.001">
+  <context>
+    <input/>
+    <output/>
+    <macros/>
+  </context>
+  <operator activated="true" class="process" compatibility="9.4.000" expanded="true" name="Process" origin="GENERATED_TUTORIAL">
+    <parameter key="logverbosity" value="init"/>
+    <parameter key="random_seed" value="2001"/>
+    <parameter key="send_mail" value="never"/>
+    <parameter key="notification_email" value=""/>
+    <parameter key="process_duration_for_mail" value="30"/>
+    <parameter key="encoding" value="SYSTEM"/>
+    <process expanded="true">
+      <operator activated="true" class="read_excel" compatibility="12.0.001" expanded="true" height="68" name="Read Excel" width="90" x="45" y="34">
+        <parameter key="excel_file" value="C:\Users\Erick_laptop\Documents\INGENIERIA_EN_CIENCIAS_DE_LA_COMPUTACION\CICLO_II_2025\DMD\Desafio2\Desafio2_DMD_MM233183\data\primer_compra.xlsx"/>
+        <parameter key="sheet_selection" value="sheet number"/>
+        <parameter key="sheet_number" value="1"/>
+        <parameter key="imported_cell_range" value="A1"/>
+        <parameter key="encoding" value="SYSTEM"/>
+        <parameter key="use_header_row" value="true"/>
+        <parameter key="header_row" value="1"/>
+        <parameter key="first_row_as_names" value="true"/>
+        <list key="annotations"/>
+        <parameter key="date_format" value=""/>
+        <parameter key="time_zone" value="America/El_Salvador"/>
+        <parameter key="locale" value="English (United States)"/>
+        <parameter key="read_all_values_as_polynominal" value="false"/>
+        <list key="data_set_meta_data_information">
+          <parameter key="0" value="Primer_Compra.true.polynominal.attribute"/>
+          <parameter key="1" value="Estado Civil.true.integer.attribute"/>
+          <parameter key="2" value="Edad.true.integer.attribute"/>
+          <parameter key="3" value="Sueldo.true.integer.attribute"/>
+        </list>
+        <parameter key="read_not_matching_values_as_missings" value="false"/>
+      </operator>
+      <operator activated="true" class="read_excel" compatibility="12.0.001" expanded="true" height="68" name="Read Excel (2)" width="90" x="45" y="136">
+        <parameter key="excel_file" value="C:\Users\Erick_laptop\Documents\INGENIERIA_EN_CIENCIAS_DE_LA_COMPUTACION\CICLO_II_2025\DMD\Desafio2\Desafio2_DMD_MM233183\data\primer_compra.xlsx"/>
+        <parameter key="sheet_selection" value="sheet number"/>
+        <parameter key="sheet_number" value="1"/>
+        <parameter key="imported_cell_range" value="A1"/>
+        <parameter key="encoding" value="SYSTEM"/>
+        <parameter key="use_header_row" value="true"/>
+        <parameter key="header_row" value="1"/>
+        <parameter key="first_row_as_names" value="true"/>
+        <list key="annotations"/>
+        <parameter key="date_format" value=""/>
+        <parameter key="time_zone" value="America/El_Salvador"/>
+        <parameter key="locale" value="English (United States)"/>
+        <parameter key="read_all_values_as_polynominal" value="false"/>
+        <list key="data_set_meta_data_information">
+          <parameter key="0" value="Primer_Compra.true.polynominal.attribute"/>
+          <parameter key="1" value="Estado Civil.true.integer.attribute"/>
+          <parameter key="2" value="Edad.true.integer.attribute"/>
+          <parameter key="3" value="Sueldo.true.integer.attribute"/>
+        </list>
+        <parameter key="read_not_matching_values_as_missings" value="false"/>
+      </operator>
+      <operator activated="true" class="read_excel" compatibility="12.0.001" expanded="true" height="68" name="Read Excel (3)" width="90" x="45" y="238">
+        <parameter key="excel_file" value="C:\Users\Erick_laptop\Documents\INGENIERIA_EN_CIENCIAS_DE_LA_COMPUTACION\CICLO_II_2025\DMD\Desafio2\Desafio2_DMD_MM233183\data\whisky.xls"/>
+        <parameter key="sheet_selection" value="sheet number"/>
+        <parameter key="sheet_number" value="1"/>
+        <parameter key="imported_cell_range" value="A1"/>
+        <parameter key="encoding" value="SYSTEM"/>
+        <parameter key="use_header_row" value="true"/>
+        <parameter key="header_row" value="1"/>
+        <parameter key="first_row_as_names" value="true"/>
+        <list key="annotations"/>
+        <parameter key="date_format" value=""/>
+        <parameter key="time_zone" value="America/El_Salvador"/>
+        <parameter key="locale" value="English (United States)"/>
+        <parameter key="read_all_values_as_polynominal" value="false"/>
+        <list key="data_set_meta_data_information">
+          <parameter key="0" value="id_Whisky.true.integer.attribute"/>
+          <parameter key="1" value="Precio.true.integer.attribute"/>
+          <parameter key="2" value="Malta.true.integer.attribute"/>
+          <parameter key="3" value="Categoria.true.polynominal.attribute"/>
+          <parameter key="4" value="Añejamiento.true.real.attribute"/>
+          <parameter key="5" value="Calidad.true.integer.attribute"/>
+        </list>
+        <parameter key="read_not_matching_values_as_missings" value="false"/>
+      </operator>
+      <connect from_op="Read Excel" from_port="output" to_port="result 1"/>
+      <connect from_op="Read Excel (2)" from_port="output" to_port="result 2"/>
+      <connect from_op="Read Excel (3)" from_port="output" to_port="result 3"/>
+      <portSpacing port="source_input 1" spacing="0"/>
+      <portSpacing port="sink_result 1" spacing="0"/>
+      <portSpacing port="sink_result 2" spacing="0"/>
+      <portSpacing port="sink_result 3" spacing="0"/>
+      <portSpacing port="sink_result 4" spacing="0"/>
+      <background height="232" location="//Samples/Tutorials/Basics/01/tutorial1" width="1502" x="26" y="47"/>
+    </process>
+  </operator>
+</process>
